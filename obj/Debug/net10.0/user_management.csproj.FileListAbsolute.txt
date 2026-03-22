@@ -1,0 +1,15 @@
+C:\Users\crist\source\repos\user_management\bin\Debug\net10.0\user_management.exe
+C:\Users\crist\source\repos\user_management\bin\Debug\net10.0\user_management.deps.json
+C:\Users\crist\source\repos\user_management\bin\Debug\net10.0\user_management.runtimeconfig.json
+C:\Users\crist\source\repos\user_management\bin\Debug\net10.0\user_management.dll
+C:\Users\crist\source\repos\user_management\bin\Debug\net10.0\user_management.pdb
+C:\Users\crist\source\repos\user_management\obj\Debug\net10.0\user_management.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crist\source\repos\user_management\obj\Debug\net10.0\user_management.AssemblyInfoInputs.cache
+C:\Users\crist\source\repos\user_management\obj\Debug\net10.0\user_management.AssemblyInfo.cs
+C:\Users\crist\source\repos\user_management\obj\Debug\net10.0\user_management.csproj.CoreCompileInputs.cache
+C:\Users\crist\source\repos\user_management\obj\Debug\net10.0\user_management.sourcelink.json
+C:\Users\crist\source\repos\user_management\obj\Debug\net10.0\user_management.dll
+C:\Users\crist\source\repos\user_management\obj\Debug\net10.0\refint\user_management.dll
+C:\Users\crist\source\repos\user_management\obj\Debug\net10.0\user_management.pdb
+C:\Users\crist\source\repos\user_management\obj\Debug\net10.0\user_management.genruntimeconfig.cache
+C:\Users\crist\source\repos\user_management\obj\Debug\net10.0\ref\user_management.dll
